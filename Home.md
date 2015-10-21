@@ -2,4 +2,6 @@
 
 Missile Warfare is a multiplayer projectile game where players will attempt to shoot each other down in an arena setting. The arena will feature two islands where the players will take on the role of characters in the form of shapes. This geometric warfare will lead to violent clashes between triangles, squares, and circles of colors red and blue. May the best shape win!
 
+There are three other pages in the Wiki. Please look to them as reference.
+
 If you find that there are errors in this Wiki, it is open to editing. Thus, feel free to add or edit content as you see fit (within reason of course).
