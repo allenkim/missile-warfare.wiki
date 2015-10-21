@@ -1,6 +1,6 @@
-Welcome to the Missile Warfare Wiki!
+# Missile Warfare
 
-# Missile Warfare - A Multiplayer Projectile Game
+Missile Warfare is a multiplayer projectile game where players will attempt to shoot each other down in an arena setting. 
 
 ## Quick Explanation of the Project Directory
 
