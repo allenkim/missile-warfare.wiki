@@ -1,5 +1,3 @@
-## Quick Explanation of the Project Directory
-
 * public - Stores the files for serving static web pages
   * assets
     * This folder stores the assets of the game such as images or music
