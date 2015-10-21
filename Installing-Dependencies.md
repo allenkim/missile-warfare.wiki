@@ -1,5 +1,3 @@
-## Installing the dependencies
-
 For dependencies, make sure node is installed and run
 
 `npm install`
