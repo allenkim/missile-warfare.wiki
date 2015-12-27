@@ -6,9 +6,6 @@ May the best shape win!
 
 **There are three other pages in the Wiki. Please look to them as reference.**
 
-This will also be a nice place to have a checklist of what we want to do. Maybe we can list goals here, so people can refer to it.
-
-1. Set up template of the project with TODOs.
-2. Create assets for the shapes.
+At the moment, the main menu is created and the players can shoot each other down with triangles.
 
 If you find that there are errors in this Wiki, it is open to editing. Thus, feel free to add or edit content as you see fit. Previous versions are saved, but please edit within reason.
