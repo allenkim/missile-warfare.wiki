@@ -2,6 +2,7 @@
   * assets
     * This folder stores the assets of the game such as images or music
   * game
+    * The zeroth state that initializes Phaser and adds in all the following states.
     * Boot.js
       * The first state that is called that determines preliminary settings and loads the loading bar
     * Preloader.js
@@ -10,8 +11,8 @@
       * The state after Preloader that will act as the main menu for the game
     * Game.js
       * The state that will hold the actual gameplay
-    * phaser.min.js
-      * Contains all the functionality of Phaser
+  * phaser.min.js
+    * Contains all the functionality of Phaser
 * views
   * index.html
     * Web page to render for the user to see on their browser
